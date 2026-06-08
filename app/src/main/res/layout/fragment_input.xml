@@ -43,5 +43,11 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:text="OK" />
+    <Button
+        android:id="@+id/button_open"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Відкрити"
+        android:layout_marginTop="8dp"/>
 
 </LinearLayout>
